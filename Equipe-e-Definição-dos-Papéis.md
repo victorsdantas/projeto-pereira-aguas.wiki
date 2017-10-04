@@ -2,8 +2,8 @@
 
 | Equipe | Papel | Email |
 | --- | --- | --- |
-| José Victor da Silva Dantas | Gerente, analista e desenvolvedor | victorsdantas1@gmail.com |
-| Sheydson Carlos Santos Cortez | Gerente, analista e desenvolvedor | sheydsoncortez@gmail.com |
-| Douglas Oliveira Santos | Gerente, analista e desenvolvedor | --- |
-| Roberto de Sousa Rocha | Gerente, analista e desenvolvedor | --- |
-| Mikaelly Sandy Melo Nunes | Gerente, analista e desenvolvedor | --- |
+| José Victor da Silva Dantas | Gerente e analista | victorsdantas1@gmail.com |
+| Sheydson Carlos Santos Cortez | Analista e desenvolvedor | sheydsoncortez@gmail.com |
+| Douglas Oliveira Santos | Analista e desenvolvedor | douglas.ifrn@yahoo.com.br |
+| Roberto de Sousa Rocha | Analista e desenvolvedor | roberto_rocha_11@hotmail.com |
+| Mikaelly Sandy Melo Nunes | Analista e desenvolvedor | mikaelly_sandy@hotmail.com |
