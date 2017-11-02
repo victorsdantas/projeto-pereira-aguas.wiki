@@ -7,4 +7,4 @@ O projeto Pereira Águas é um sistema voltado para o ramo de vendas de galões 
 
 *[Matriz de Competencias](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Matriz-de-Compet%C3%AAncias)
 
-*[Resumo do Documento de Visão](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Resumo-Documento-de-Vis%C3%A3o)
+*[Resumo do Documento de Visão e Requisitos](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Resumo-Documento-de-Vis%C3%A3o)
