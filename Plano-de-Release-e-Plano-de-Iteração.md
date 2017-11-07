@@ -7,7 +7,7 @@ Definição de datas e atividades do plano de release e do plano de iteração.
 | --- | --- |
 | **Gerente** | **Roberto Rocha** |
 | Data Início | 18/10/2017 |
-| Data Final | 07/11/2017 |
+| Data Final | 10/11/2017 |
 
 # Releases e Iterações
 
