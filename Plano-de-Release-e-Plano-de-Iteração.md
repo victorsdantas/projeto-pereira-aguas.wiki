@@ -7,7 +7,7 @@ Definição de datas e atividades do plano de release e do plano de iteração.
 | --- | --- |
 | **Gerente** | **Roberto Rocha** |
 | Data Início | 18/10/2017 |
-| Data Final | 10/11/2017 |
+| Data Final | 07/11/2017 |
 
 # Releases e Iterações
 
@@ -19,16 +19,11 @@ Definição de datas e atividades do plano de release e do plano de iteração.
 | Data Final | 10/11/2017 |
 | --- | --- |
 | **Iteração 01**| **Gerente: Roberto Rocha** |
-| Tarefa 01 | Detalhar US01 |
-| Data Início | 20/10/2017 |
-| Data Final | 10/11/2017 |
-| --- | --- |
-| **Iteração 02**| **Gerente: Roberto Rocha** |
 | Tarefa 01 | Implementar US01 |
 | Data Início | 24/10/2017 |
 | Data Final | 10/11/2017 |
 | --- | --- |
-| **Iteração 03**| **Gerente: Roberto Rocha** |
+| **Iteração 02**| **Gerente: Roberto Rocha** |
 | Tarefa 01 | Testar US01 |
 | Data Início | 30/10/2017 |
 | Data Final | 10/11/2017 |
