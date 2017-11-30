@@ -28,5 +28,5 @@ FornecedorProd (_**cod_fornecedor**_, _**cod_prod**_);
 
 ##Gerente
 |Campo Logico|Campo Fisico|Tipo|PK|FK|Restrições|Observações|
-|---|---|---|---|---|---|---|
-||||||||
+| --- | --- | --- | --- | --- | --- | --- |
+| | | | | | | |
