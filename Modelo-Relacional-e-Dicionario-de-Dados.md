@@ -25,3 +25,8 @@ FornecedorProd (_**cod_fornecedor**_, _**cod_prod**_);
 ### Obs: os atributos em italico são chaves estrangeiras.
 
 ### Dicionario de Dados
+
+##Gerente
+|Campo Logico|Campo Fisico|Tipo|PK|FK|Restrições|Observações|
+|---|---|---|---|---|---|---|
+||||||||
