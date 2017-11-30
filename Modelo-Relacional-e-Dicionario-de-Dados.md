@@ -26,7 +26,7 @@ FornecedorProd (_**cod_fornecedor**_, _**cod_prod**_);
 
 ### Dicionario de Dados
 
-##Gerente
+## Gerente
 |Campo Logico|Campo Fisico|Tipo|PK|FK|Restrições|Observações|
 | --- | --- | --- | --- | --- | --- | --- |
 | | | | | | | |
