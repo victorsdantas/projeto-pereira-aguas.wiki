@@ -15,7 +15,8 @@
 | TA1.9 | Pesquisar o cliente informando os dados incorretamente (Cliente não encontrado!) |
 
 ### User Story 02 - Manter Fornecedor
-| US02 | ----- |
+| US02 | 
+Como administrador da empresa, quero cadastrar um fornecedor no sistema, informando seu nome e telefone de contato. Será possível incluir, alterar, excluir e pesquisar um fornecedor por todos os atributos |
 | --- | --- |
 | Requisitos Envolvidos | RF4 |
 | Testes de Aceitação | Descrição do Teste |
@@ -30,7 +31,7 @@
 
 
 ### User Story 03 - Manter Produtos
-| US03 | ----- |
+| US03 | O administrador da empresa fará o cadastro de produtos no sistema. Será possível incluir, alterar, excluir e pesquisar um cliente por todos os atributos |
 | --- | --- |
 | Requisitos Envolvidos | RF5, RF6, RF7 |
 | Testes de Aceitação | Descrição do Teste |
