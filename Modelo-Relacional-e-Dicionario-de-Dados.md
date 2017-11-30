@@ -4,7 +4,7 @@
 
 Gerente (**RG**, nome, telefone);
 
-Produto (**cod_prod**,nome,preco,_cod_estoque,RG_gerente_);
+Produto (**cod_prod**,nome,preco,qunatidade,_cod_estoque,RG_gerente_);
 
 Estoque(**cod**,quantidadeProd);
 
