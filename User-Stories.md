@@ -18,11 +18,32 @@
 | US02 | ----- |
 | --- | --- |
 | Requisitos Envolvidos | RF4 |
+| Testes de Aceitação | Descrição do Teste |
+| TA2.1 | Todos os dados dos fornecedores são informados corretamente e seu cadastro é feito. (Fornecedor cadastrado com sucesso!)| 
+| TA2.2 | Algum(ns) dado(s) do formulário de cadastro não é/são informado(s). (Cadastro não realizado, preencha todos os campos corretamente).| 
+| TA2.3 | Alterar um fornecedor informando os dados corretamente (Fornecedor alterado com sucesso!)| 
+| TA2.4 | Alterar um fornecedor informando os dados incorretamente (Informe os dados corretamente para alterar!!)| 
+| TA2.5 | Excluir um fornecedor existente (Fornecedor excluído com sucesso!)| 
+| TA2.6 | Excluir um fornecedor inexistente (Fornecedor não existe!)| 
+| TA2.7 | Pesquisar o fornecedor informando os dados corretamente (Fornecedor encontrado!)| 
+| TA2.8 | Pesquisar o fornecedor informando os dados incorretamente (Fornecedor não encontrado!) | 
+
 
 ### User Story 03 - Manter Produtos
-| US04 | ----- |
+| US03 | ----- |
 | --- | --- |
 | Requisitos Envolvidos | RF5, RF6, RF7 |
+| Testes de Aceitação | Descrição do Teste |
+|TA3.1 | Cadastrar um produto com todos os seus campos preenchidos e dados corretos. (Cadastro realizado com sucesso)|
+|TA3.2 | Cadastrar um produto sem algum dos seus campos preenchidos e dados corretos. (Cadastro não pode ser efetuado, preencha os campos obrigatórios)|
+|TA3.3 | Cadastrar um produto com todos os seus campos preenchidos e dados incorretos. (Cadastro não pode ser efetuado, preencha corretamente os campos obrigatórios)|
+|TA3.4 | Alterar um produto com todos os seus campos preenchidos e dados corretos. (Alteração realizado com sucesso)|
+|TA3.5 | Alterar um produto com todos os seus campos preenchidos e dados incorretos. (Alteração não pode ser efetuado, preencha corretamente os campos obrigatórios)|
+|TA3.6 | Excluir um cliente existente (Cliente excluído com sucesso!)|
+|TA3.7 | Excluir um cliente inexistente (Cliente não existe!)|
+|TA3.8 | Excluir um cliente com pedidos (Cliente não pode ser excluído, pois tem pedido(s)!)|
+|TA3.9 | Exibir tipos de água. (Exibe uma tabela com os tipos de água disponíveis) |
+
 
 ### User Story 05 - Fazer Pedido
 | US05 | Como cliente cadastrado no sistema, quero realizar um pedido para que seja entregue. O funcionário também poderá cadastrar um pedido que não tenha sido realizado via web. |
