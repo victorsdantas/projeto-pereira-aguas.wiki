@@ -24,8 +24,8 @@ O gerente do estabelecimento poderá cadastrar seus fornecedores e comparar pre�
 
 * [Arquitetura do Software](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Arquitetura-de-Sottware)
 
-*[Diagrama UML](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Diagrama-de-Classe-UML)
+* [Diagrama UML](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Diagrama-de-Classe-UML)
 
-*[Plano de Release e Iteração](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Plano-de-Release-e-Plano-de-Itera%C3%A7%C3%A3o)
+* [Plano de Release e Iteração](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Plano-de-Release-e-Plano-de-Itera%C3%A7%C3%A3o)
 
-*[Relatório de Testes](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Relat%C3%B3rio-de-Testes)
+* [Relatório de Testes](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Relat%C3%B3rio-de-Testes)
