@@ -15,3 +15,17 @@ O gerente do estabelecimento poderá cadastrar seus fornecedores e comparar pre�
 * [Matriz de Competencias](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Matriz-de-Compet*%C3%AAncias)
 
 * [Resumo do Documento de Visão e Requisitos](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Resumo-Documento-de-Vis%C3%A3o)
+
+* [User Stories](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/User-Stories)
+
+* [Modelo Relacional e Dicionario de Dados](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Modelo-Relacional-e-Dicionario-de-Dados)
+
+* [Modelo de Dados](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Modelo-Relacional-e-Dicionario-de-Dados)
+
+* [Arquitetura do Software](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Arquitetura-de-Sottware)
+
+*[Diagrama UML](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Diagrama-de-Classe-UML)
+
+*[Plano de Release e Iteração](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Plano-de-Release-e-Plano-de-Itera%C3%A7%C3%A3o)
+
+*[Relatório de Testes](https://github.com/victorsdantas/projeto-pereira-aguas/wiki/Relat%C3%B3rio-de-Testes)
