@@ -1,4 +1,3 @@
-# Plano de Release e Plano de Iteração
 Definição de datas e atividades do plano de release e do plano de iteração.
 
 # User Story Base - US00
