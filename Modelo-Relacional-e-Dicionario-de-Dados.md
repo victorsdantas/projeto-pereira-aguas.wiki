@@ -1,5 +1,8 @@
 ## Modelo Relacional e Dicionario de Dados
 
+### Diagrama Entidade Relacionamento
+![](https://github.com/victorsdantas/projeto-pereira-aguas/blob/master/imagens/PereraAguas.jpg)
+
 ### Modelo Relacional
 
 Gerente (**RG**, nome, telefone);
